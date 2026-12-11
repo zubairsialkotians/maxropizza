@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Text, Image, ActivityIndicator, Platform } from 'react-native';
-import { NavigationContainer, createNavigationContainerRef } from '@react-navigation/native';
+import { NavigationContainer, DarkTheme, createNavigationContainerRef } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
@@ -71,6 +71,8 @@ import PosOrderScreen from './screens/PosOrderScreen';
 
 const Stack = createNativeStackNavigator();
 const navigationRef = createNavigationContainerRef();
+// Dark screens behind every page (no white flash between pages)
+const navTheme = { ...DarkTheme, colors: { ...DarkTheme.colors, primary: colors.primary, background: colors.background, card: colors.surface, text: colors.text, border: colors.border, notification: colors.brand } };
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -134,7 +136,7 @@ const ROUTES = {
 // Shown while the shop info loads on first launch (after the native splash)
 function Splash({ shop, error, onRetry }) {
   return (
-    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: '#fff', padding: 24 }}>
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surface, padding: 24 }}>
       {shop?.logo_url
         ? <Image source={{ uri: shop.logo_url }} style={{ width: 120, height: 120, borderRadius: 24 }} resizeMode="contain" />
         : <Image source={require('./assets/icon.png')} style={{ width: 110, height: 110, borderRadius: 24 }} />}
@@ -185,8 +187,8 @@ export default function App() {
       <DismissKeyboard>
         <AuthProvider>
           <CartProvider>
-            <NavigationContainer ref={navigationRef}>
-              <StatusBar style="dark" />
+            <NavigationContainer ref={navigationRef} theme={navTheme}>
+              <StatusBar style="light" />
               <NotificationListeners />
               <Routes />
               <PrintHost />

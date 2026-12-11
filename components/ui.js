@@ -86,7 +86,7 @@ export function SectionTitle({ children, right }) {
 export function Button({ title, onPress, variant = 'primary', loading, disabled, icon, small, style, testID }) {
   const v = {
     primary: { bg: colors.brand, fg: colors.onBrand, border: colors.brand },
-    outline: { bg: '#fff', fg: colors.primary, border: colors.primary },
+    outline: { bg: colors.surface, fg: colors.primary, border: colors.primary },
     danger: { bg: colors.danger, fg: '#fff', border: colors.danger },
     success: { bg: colors.success, fg: '#fff', border: colors.success },
     ghost: { bg: colors.primarySoft, fg: colors.primary, border: colors.primarySoft },
@@ -116,6 +116,7 @@ export const Field = React.forwardRef(function Field({ label, error, hint, style
       <TextInput
         ref={ref}
         placeholderTextColor={colors.faint}
+        keyboardAppearance="dark"
         style={[s.input, multiline && { height: 90, textAlignVertical: 'top', paddingTop: 12 }, error && { borderColor: colors.danger }, inputStyle]}
         multiline={multiline}
         {...props}
@@ -251,6 +252,7 @@ export function SearchBar({ value, onChangeText, placeholder = 'Search' }) {
         onChangeText={onChangeText}
         placeholder={placeholder}
         placeholderTextColor={colors.faint}
+        keyboardAppearance="dark"
         style={s.searchInput}
         returnKeyType="search"
         autoCorrect={false}
@@ -445,7 +447,7 @@ export const s = StyleSheet.create({
     backgroundColor: colors.surface, borderBottomWidth: 1, borderBottomColor: colors.border,
   },
   headerBtn: { padding: 6 },
-  headerTitle: { fontSize: 18, fontWeight: '800', color: colors.black },
+  headerTitle: { fontSize: 18, fontWeight: '800', color: colors.heading },
   headerSub: { fontSize: 12, color: colors.muted, marginTop: 1 },
   dot: { position: 'absolute', top: 0, right: 0, backgroundColor: colors.danger, borderRadius: 9, minWidth: 18, height: 18, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
   dotText: { color: '#fff', fontSize: 10, fontWeight: '800' },
@@ -459,7 +461,7 @@ export const s = StyleSheet.create({
   btnText: { fontSize: 15, fontWeight: '700' },
   label: { fontSize: 13, fontWeight: '700', color: colors.text, marginBottom: 6 },
   input: {
-    backgroundColor: '#fff', borderWidth: 1.5, borderColor: colors.border, borderRadius: 14,
+    backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border, borderRadius: 14,
     paddingHorizontal: 14, height: 48, fontSize: 15, color: colors.text, outlineStyle: 'none',
   },
   select: { flexDirection: 'row', alignItems: 'center', gap: 6 },
@@ -467,13 +469,13 @@ export const s = StyleSheet.create({
   hint: { fontSize: 12, color: colors.faint, marginTop: 4 },
   chip: {
     flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 12, height: 34, borderRadius: 17,
-    backgroundColor: '#fff', borderWidth: 1, borderColor: colors.border, alignSelf: 'flex-start',
+    backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, alignSelf: 'flex-start',
   },
   chipActive: { backgroundColor: colors.brand, borderColor: colors.brand },
   chipText: { fontSize: 13, fontWeight: '600', color: colors.text, maxWidth: 220 },
-  seg: { flexDirection: 'row', backgroundColor: '#e7ebf3', borderRadius: 12, padding: 3, marginBottom: 12 },
+  seg: { flexDirection: 'row', backgroundColor: colors.surface, borderRadius: 12, padding: 3, marginBottom: 12 },
   segItem: { flex: 1, paddingVertical: 8, alignItems: 'center', borderRadius: 10 },
-  segActive: { backgroundColor: '#fff' },
+  segActive: { backgroundColor: colors.black },
   segText: { fontSize: 13, fontWeight: '700', color: colors.muted },
   badge: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 8 },
   badgeText: { fontSize: 11, fontWeight: '800', textTransform: 'capitalize' },
@@ -497,7 +499,7 @@ export const s = StyleSheet.create({
   itemMeta: { fontSize: 12, color: colors.faint, marginTop: 2 },
   itemRight: { fontSize: 15, fontWeight: '800' },
   search: {
-    flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#fff', borderRadius: 23,
+    flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: colors.surface, borderRadius: 23,
     borderWidth: 1, borderColor: colors.border, paddingHorizontal: 16, height: 46, marginBottom: 12,
     shadowColor: '#000', shadowOpacity: 0.05, shadowRadius: 6, shadowOffset: { width: 0, height: 2 }, elevation: 1,
   },
@@ -508,10 +510,10 @@ export const s = StyleSheet.create({
     shadowColor: '#000', shadowOpacity: 0.2, shadowRadius: 8, shadowOffset: { width: 0, height: 4 }, elevation: 5,
   },
   fabText: { color: colors.onBrand, fontWeight: '800', fontSize: 15 },
-  modalBack: { flex: 1, backgroundColor: 'rgba(0,0,0,0.4)', justifyContent: 'flex-end' },
+  modalBack: { flex: 1, backgroundColor: 'rgba(0,0,0,0.65)', justifyContent: 'flex-end' },
   sheet: { backgroundColor: colors.background, borderTopLeftRadius: 20, borderTopRightRadius: 20, padding: 14, maxHeight: '80%' },
   sheetHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 },
-  sheetTitle: { fontSize: 17, fontWeight: '800', color: colors.black },
+  sheetTitle: { fontSize: 17, fontWeight: '800', color: colors.heading },
   option: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 6, borderBottomWidth: 1, borderBottomColor: colors.border },
   optionText: { fontSize: 15, color: colors.text, fontWeight: '600' },
 });

@@ -199,10 +199,10 @@ const st = StyleSheet.create({
   viewRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginBottom: 10 },
   keys: { flex: 1, color: colors.muted, fontSize: 12, fontWeight: '600' },
   cartBar: {
-    position: 'absolute', left: 14, right: 14, bottom: 18, height: 58, borderRadius: 29, backgroundColor: colors.black,
+    position: 'absolute', left: 14, right: 14, bottom: 18, height: 58, borderRadius: 29, backgroundColor: colors.brand,
     flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 14,
     shadowColor: '#000', shadowOpacity: 0.2, shadowRadius: 10, shadowOffset: { width: 0, height: 4 }, elevation: 6,
   },
-  cartCount: { backgroundColor: colors.brand, borderRadius: 14, minWidth: 28, height: 28, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
+  cartCount: { backgroundColor: 'rgba(0,0,0,0.35)', borderRadius: 14, minWidth: 28, height: 28, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
   cartBarText: { color: '#fff', fontWeight: '800', fontSize: 16 },
 });

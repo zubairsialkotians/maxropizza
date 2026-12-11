@@ -106,7 +106,7 @@ export default function PrivacyPolicyScreen() {
 
 const st = StyleSheet.create({
   p: { fontSize: 15, color: colors.text, lineHeight: 22 },
-  note: { backgroundColor: '#fffbd6', borderColor: '#efe39a', borderWidth: 1, borderRadius: 12, padding: 12, marginTop: 14 },
+  note: { backgroundColor: colors.warningSoft, borderColor: colors.warning, borderWidth: 1, borderRadius: 12, padding: 12, marginTop: 14 },
   noteText: { fontSize: 14, color: colors.text, lineHeight: 21, fontWeight: '600' },
   section: { marginTop: 22 },
   h: { fontSize: 17, fontWeight: '800', color: colors.text, marginBottom: 8 },

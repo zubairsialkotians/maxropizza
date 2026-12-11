@@ -211,13 +211,13 @@ export function ItemTable({ width, onSizes, bottomPadding = 30, header }) {
 
 const st = StyleSheet.create({
   search: {
-    flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#fff', borderRadius: 12, borderWidth: 1.5,
+    flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: colors.surface, borderRadius: 12, borderWidth: 1.5,
     borderColor: colors.primary, paddingHorizontal: 12, height: 46, marginBottom: 10,
   },
   searchInput: { flex: 1, fontSize: 15, color: colors.text, height: '100%', outlineStyle: 'none' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12 },
   headRow: { paddingVertical: 8, backgroundColor: colors.black, borderTopLeftRadius: 10, borderTopRightRadius: 10, marginTop: 4 },
-  bodyRow: { paddingVertical: 8, minHeight: 52, backgroundColor: '#fff', borderBottomWidth: 1, borderBottomColor: colors.border },
+  bodyRow: { paddingVertical: 8, minHeight: 52, backgroundColor: colors.surface, borderBottomWidth: 1, borderBottomColor: colors.border },
   hiRow: { backgroundColor: colors.primarySoft },
   th: { color: '#fff', fontWeight: '800', fontSize: 12, textTransform: 'uppercase', letterSpacing: 0.4 },
   td: { color: colors.text, fontSize: 14 },

@@ -319,12 +319,12 @@ export function PanelCheckout({ width, onBack, bottomInset = true }) {
 
 const st = StyleSheet.create({
   panel: {
-    backgroundColor: '#fff', borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14,
+    backgroundColor: colors.surface, borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14,
     shadowColor: colors.shadow, shadowOpacity: 0.08, shadowRadius: 12, shadowOffset: { width: -3, height: 0 }, elevation: 6,
   },
   head: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 8 },
   back: { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.primarySoft },
-  title: { fontSize: 19, fontWeight: '900', color: colors.black },
+  title: { fontSize: 19, fontWeight: '900', color: colors.heading },
   sub: { color: colors.muted, fontSize: 13, marginTop: 1 },
   foot: { borderTopWidth: 1, borderTopColor: colors.border, paddingTop: 12 },
 });

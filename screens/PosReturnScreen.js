@@ -95,7 +95,7 @@ function ReturnTaking({ navigation }) {
       )}
       {!split && (
         <Modal visible={review} animationType="slide" onRequestClose={() => setReview(false)}>
-          <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: '#fff' }}>
+          <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: colors.surface }}>
             <ReturnPanel width={width} onDone={done} onBack={() => setReview(false)} />
           </View>
         </Modal>
@@ -255,9 +255,9 @@ function ReturnPanel({ width, onDone, onBack }) {
 }
 
 const st = StyleSheet.create({
-  panel: { backgroundColor: '#fff', borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14 },
+  panel: { backgroundColor: colors.surface, borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14 },
   head: { flexDirection: 'row', alignItems: 'center', marginBottom: 8 },
-  title: { fontSize: 19, fontWeight: '900', color: colors.black },
+  title: { fontSize: 19, fontWeight: '900', color: colors.heading },
   sub: { color: colors.muted, fontSize: 13, marginTop: 1 },
   clear: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, height: 32, borderRadius: 16, backgroundColor: colors.dangerSoft },
   empty: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 16 },

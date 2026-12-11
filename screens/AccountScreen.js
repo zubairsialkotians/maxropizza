@@ -50,7 +50,7 @@ export default function AccountScreen({ navigation }) {
       {!user ? (
         <>
           <Card>
-            <Text style={{ fontSize: 18, fontWeight: '800', color: colors.black }}>Welcome to {shop?.name}</Text>
+            <Text style={{ fontSize: 18, fontWeight: '800', color: colors.heading }}>Welcome to {shop?.name}</Text>
             <Text style={{ color: colors.muted, marginTop: 4 }}>Log in to see your orders and check out faster.</Text>
           </Card>
           <Button testID="go-login" title="Log in" icon="log-in-outline" onPress={() => navigation.navigate('Login')} style={{ marginBottom: 10 }} />
@@ -60,7 +60,7 @@ export default function AccountScreen({ navigation }) {
       ) : (
         <>
           <Card>
-            <Text style={{ fontSize: 18, fontWeight: '800', color: colors.black }}>{user.name}</Text>
+            <Text style={{ fontSize: 18, fontWeight: '800', color: colors.heading }}>{user.name}</Text>
             <Text style={{ color: colors.muted, marginBottom: 6 }}>{user.email}</Text>
             {!!user.phone && <KV label="Phone" value={user.phone} />}
             {(isStaff || isTeam || isCashier) && <KV label="Role" value={`${ROLE_LABELS[user.role]}${user.branch ? ` · ${user.branch.name}` : ''}`} />}

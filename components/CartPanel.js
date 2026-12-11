@@ -154,11 +154,11 @@ export function SizePicker({ product, onClose }) {
 
 const st = StyleSheet.create({
   panel: {
-    backgroundColor: '#fff', borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14,
+    backgroundColor: colors.surface, borderLeftWidth: 1, borderLeftColor: colors.border, paddingHorizontal: 14, paddingTop: 14,
     shadowColor: colors.shadow, shadowOpacity: 0.08, shadowRadius: 12, shadowOffset: { width: -3, height: 0 }, elevation: 6,
   },
   head: { flexDirection: 'row', alignItems: 'center', marginBottom: 8 },
-  title: { fontSize: 19, fontWeight: '900', color: colors.black },
+  title: { fontSize: 19, fontWeight: '900', color: colors.heading },
   sub: { color: colors.muted, fontSize: 13, marginTop: 1 },
   clear: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, height: 32, borderRadius: 16, backgroundColor: colors.dangerSoft },
   customer: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.primarySoft, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 7, marginBottom: 6 },
@@ -173,9 +173,9 @@ const st = StyleSheet.create({
   foot: { borderTopWidth: 1, borderTopColor: colors.border, paddingTop: 12 },
   totalRow: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' },
   totalLabel: { fontSize: 15, fontWeight: '700', color: colors.text },
-  total: { fontSize: 22, fontWeight: '900', color: colors.black },
-  sizeBack: { flex: 1, backgroundColor: 'rgba(12,35,22,0.35)', alignItems: 'center', justifyContent: 'center', padding: 24 },
-  sizeCard: { width: '100%', maxWidth: 460, backgroundColor: '#fff', borderRadius: 22, padding: 18 },
+  total: { fontSize: 22, fontWeight: '900', color: colors.heading },
+  sizeBack: { flex: 1, backgroundColor: 'rgba(0,0,0,0.65)', alignItems: 'center', justifyContent: 'center', padding: 24 },
+  sizeCard: { width: '100%', maxWidth: 460, backgroundColor: colors.surface, borderRadius: 22, padding: 18 },
   sizeRow: {
     flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12, paddingHorizontal: 14, marginBottom: 10,
     borderRadius: 14, borderWidth: 1.5, borderColor: colors.border,

@@ -108,7 +108,7 @@ export default function AdminOrderDetailScreen({ navigation, route }) {
       ) : null}
     >
       <Card>
-        <Text style={{ fontSize: 17, fontWeight: '800', color: colors.black }}>{o.name}</Text>
+        <Text style={{ fontSize: 17, fontWeight: '800', color: colors.heading }}>{o.name}</Text>
         <Text style={s.itemSub}>{o.phone} · {o.email}</Text>
         <Text style={[s.itemSub, { color: colors.text, marginTop: 6 }]}>
           {o.fulfilment === 'pickup' ? 'Pickup from shop' : `Deliver to: ${o.address}`}

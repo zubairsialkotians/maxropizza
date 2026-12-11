@@ -22,7 +22,7 @@ export default function OrderPlacedScreen({ navigation, route }) {
         <View style={{ width: 84, height: 84, borderRadius: 42, backgroundColor: colors.successSoft, alignItems: 'center', justifyContent: 'center' }}>
           <Ionicons name="checkmark" size={52} color={colors.success} />
         </View>
-        <Text style={{ fontSize: 22, fontWeight: '800', color: colors.black, marginTop: 14 }}>Thank you!</Text>
+        <Text style={{ fontSize: 22, fontWeight: '800', color: colors.heading, marginTop: 14 }}>Thank you!</Text>
         <Text style={{ color: colors.muted, textAlign: 'center', marginTop: 6 }}>
           Your order {order.order_no} has been sent to the shop.{'\n'}We'll notify you when it's confirmed.
         </Text>

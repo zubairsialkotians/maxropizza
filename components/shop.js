@@ -9,7 +9,7 @@ import { useCart } from './CartContext';
 
 // Product photo, or a soft placeholder when there is none
 export function ProductImage({ uri, style, iconSize = 34 }) {
-  if (uri) return <Image source={{ uri }} style={[{ backgroundColor: '#f1f3f5' }, style]} resizeMode="cover" />;
+  if (uri) return <Image source={{ uri }} style={[{ backgroundColor: colors.surface2 }, style]} resizeMode="cover" />;
   return (
     <View style={[{ backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' }, style]}>
       <Ionicons name="image-outline" size={iconSize} color={colors.primary} />
@@ -149,9 +149,9 @@ export function IconBadge({ icon, count, dot, onPress, testID }) {
 }
 
 const st = StyleSheet.create({
-  dot: { position: 'absolute', top: 5, right: 5, width: 10, height: 10, borderRadius: 5, backgroundColor: colors.sale, borderWidth: 1.5, borderColor: '#fff' },
+  dot: { position: 'absolute', top: 5, right: 5, width: 10, height: 10, borderRadius: 5, backgroundColor: colors.sale, borderWidth: 1.5, borderColor: colors.surface },
   card: {
-    backgroundColor: '#fff', borderRadius: 18, overflow: 'hidden', marginBottom: 12,
+    backgroundColor: colors.surface, borderRadius: 18, overflow: 'hidden', marginBottom: 12,
     shadowColor: '#000', shadowOpacity: 0.08, shadowRadius: 8, shadowOffset: { width: 0, height: 3 }, elevation: 3,
   },
   cardImg: { width: '100%', aspectRatio: 1 },
